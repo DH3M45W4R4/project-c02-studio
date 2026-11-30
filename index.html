@@ -40,11 +40,205 @@
 
 <main>
   <section id="hero">
-    <h1>Sanggar Senam Sehat Ceria</h1>
-    <p>Tubuh sehat, hati senang. Bergabunglah bersama kami untuk hidup yang lebih aktif dan bugar.</p>
-    <a href="#daftar">Daftar Sekarang</a>
-    <a href="#jadwal">Lihat Jadwal</a>
+    <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 80px 24px;
+    }
+
+    .hero-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    /* Kolom teks */
+    .hero-text h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .hero-text h1 {
+      font-size: 44px;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+
+    .hero-text p {
+      margin-bottom: 16px;
+      max-width: 60ch;
+    }
+
+    .hero-text .penutup {
+      font-weight: bold;
+      margin-top: 24px;
+    }
+
+    .tagline {
+      margin-top: 8px;
+    }
+
+    /* Tombol */
+    .hero-buttons {
+      margin-top: 32px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      text-decoration: none;
+      border: 1px solid;
+    }
+
+    /* Kolom gambar (placeholder) */
+    .hero-image {
+      border: 1px solid;
+      min-height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+    }
+
+    /* Mobile */
+    @media (max-width: 800px) {
+      .hero {
+        padding: 48px 20px;
+      }
+
+      .hero-container {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero-text h1 {
+        font-size: 32px;
+      }
+
+      .hero-image {
+        min-height: 240px;
+        order: -1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero" id="hero">
+    <div class="hero-container">
+
+      <div class="hero-text">
+        <h2>Tentang CO2 Studio</h2>
+        <h1>More Than Just a Place to Exercise.</h1>
+
+        <p>CO2 Studio hadir sebagai ruang untuk bergerak, menjaga kebugaran, dan menemukan keseimbangan antara tubuh dan pikiran.</p>
+
+        <p>Kami percaya bahwa hidup sehat bukan hanya tentang aktivitas fisik, tetapi juga tentang bagaimana kita menikmati setiap gerakan, membangun energi positif, dan menciptakan kualitas hidup yang lebih baik.</p>
+
+        <p>Dengan suasana yang nyaman dan lingkungan yang positif, CO2 Studio menghadirkan berbagai aktivitas kebugaran, mulai dari Yoga, Aerobic, Zumba, serta beragam kelas aktivitas lainnya yang dirancang untuk mendukung gaya hidup aktif dan sehat.</p>
+
+        <p>Kami ingin setiap orang merasa nyaman untuk memulai, berkembang, dan menikmati perjalanan kebugarannya masing-masing.</p>
+
+        <p>Karena bagi kami, setiap gerakan memiliki arti, setiap langkah membawa perubahan, dan setiap individu berhak merasakan hidup yang lebih sehat dan bahagia.</p>
+
+        <p class="penutup">CO2 Studio – Breathe, Move, Feel Good.</p>
+        <p class="tagline">Find Your Balance. Enjoy Every Movement.</p>
+
+        <div class="hero-buttons">
+          <a href="#daftar" class="btn">Daftar Sekarang</a>
+          <a href="#jadwal" class="btn">Lihat Jadwal</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        Area foto / gambar kelas<br>(ganti dengan tag &lt;img&gt;)
+      </div>
+
+    </div>
   </section>
+   <section id="tentang">
+
+  <h2>Tentang C02 Studio</h2>
+  <p>
+    C02 Studio adalah sanggar senam aesthetic yang berdiri sejak 21 Februari 2021 dan
+    berlokasi di Pesona Mustika, Kelapa Dua, Padurenan, Bekasi. Kami percaya
+    bahwa olahraga seharusnya terasa menyenangkan, bukan beban. Karena itu
+    semboyan kami sederhana: <em>Healthy &amp; Fun</em>.
+  </p>
+
+  <h3>Cerita Kami</h3>
+  <p>
+    Semua bermula dari keinginan untuk punya tempat berolahraga yang dekat,
+    hangat, dan tidak membuat canggung. Di C02 Studio, kamu tidak perlu jago
+    dulu untuk bergabung. Cukup datang, ikuti irama, dan nikmati prosesnya
+    bersama teman-teman baru.
+  </p>
+
+  <h3>Kelas Kami</h3>
+  <ul>
+    <li>
+      <strong>Yoga</strong> &ndash; Peregangan dan pernapasan untuk melemaskan
+      tubuh, menenangkan pikiran, dan melatih keseimbangan.
+    </li>
+    <li>
+      <strong>Aerobic</strong> &ndash; Gerakan berirama diiringi musik untuk
+      menjaga stamina dan jantung tetap sehat.
+    </li>
+    <li>
+      <strong>Trampoline</strong> &ndash; Latihan melompat yang seru, membakar
+      kalori, dan ringan di sendi.
+    </li>
+  </ul>
+
+  <h3>Visi</h3>
+  <p>
+    Menjadi sanggar senam yang membuat banyak orang rutin bergerak, merasa
+    bugar, dan bahagia.
+  </p>
+
+  <h3>Misi</h3>
+  <ol>
+    <li>Menyediakan kelas senam yang menyenangkan dan mudah diikuti.</li>
+    <li>Mendorong gaya hidup aktif dan sehat di lingkungan sekitar.</li>
+    <li>Membangun komunitas yang saling menyemangati.</li>
+  </ol>
+
+  <h3>Kenapa Pilih C02 Studio?</h3>
+  <ul>
+    <li>Suasana ramah dan santai.</li>
+    <li>Pilihan kelas yang bervariasi.</li>
+    <li>Lokasi mudah dijangkau di Bekasi.</li>
+    <li>Olahraga yang seru, bukan membosankan.</li>
+  </ul>
+
+  <h3>Lokasi &amp; Kontak</h3>
+  <address>
+    Pesona Mustika No. C02, Kelapa Dua, Padurenan, Bekasi<br>
+    WhatsApp: <a href="https://wa.me/6281578747446">081578747446</a><br>
+    Instagram: C02 Studio
+  </address>
+
+</section>
+
+
 <section id="manfaat" class="benefits-section py-5">
   <div class="container py-lg-4">
 
@@ -151,6 +345,8 @@
     </div>
   </div>
 </section>
+        <section id="gallery">
+            <h3>Galeri Kami</h3>
           <div class="container mx-auto">
         <section class="splide" id="gallery" aria-label="Galeri kami">
             <h3 class="text-center" id="carousel-heading">Galeri Kami</h3>
