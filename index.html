@@ -1,880 +1,338 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
-    <link rel="shortcut icon" href="logo c02studio.jpeg" type="image/x-icon">
-    <title>C02 Studio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C02 Studio – Sanggar Senam Healthy &amp; Fun, Bekasi</title>
+<meta name="description" content="C02 Studio, sanggar senam di Kelapa Dua, Bekasi. Yoga, Aerobic, dan Trampoline dalam suasana hangat. Healthy &amp; Fun.">
+<meta name="theme-color" content="#FF9100">
+<style>
+@font-face{font-family:"Marvel";src:url("marvel%202.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{--o:#FF9100;--k:#000;--lime:#D5ED9F;--bg:#FFFBE6;--ink:#000;--mute:#4d4a3d;--card:#FFFEF5;--line:rgba(0,0,0,.12);--band:color-mix(in srgb,var(--lime) 32%,var(--bg));--emc:var(--ink);--emh:var(--o);
+--display:"Marvel","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;--sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Roboto,Arial,sans-serif;--r:24px;--ease:cubic-bezier(.2,.7,.2,1);--sh:0 1px 2px rgba(0,0,0,.04),0 10px 30px -14px rgba(0,0,0,.18)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0e0c;--ink:#FFFBE6;--mute:#bdb9a4;--card:#1a1a16;--line:rgba(255,251,230,.14);--band:#15160f;--emc:var(--o);--emh:transparent;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e0e0c;--ink:#FFFBE6;--mute:#bdb9a4;--card:#1a1a16;--line:rgba(255,251,230,.14);--band:#15160f;--emc:var(--o);--emh:transparent;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;font-weight:400;letter-spacing:0}
+h2{font-size:clamp(1.9rem,4.2vw,3.1rem)}
+em{font-style:normal;color:var(--emc);background:linear-gradient(transparent 60%,var(--emh) 60%);padding:0 .08em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+section{padding:104px 0;position:relative}
+.on-o{background:var(--o);--ink:#000;--mute:#2a1900;--bg:#FFFBE6;--line:rgba(0,0,0,.22);--emc:#000;--emh:#FFFBE6;color:#000}
+.eyebrow{display:inline-flex;align-items:center;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#000;background:var(--lime);padding:6px 14px;border-radius:99px;margin-bottom:20px}
+.lead{color:var(--mute);font-size:1.06rem;max-width:56ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 28px;border-radius:99px;font-weight:600;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s,border-color .25s;font-family:inherit;line-height:1.2;text-align:center}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--o);color:#000}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(255,145,0,.9)}
+.btn.s{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn.s:hover{background:var(--ink);color:var(--bg);transform:translateY(-2px)}
+.on-o .btn.p{background:#000;color:#FFFBE6}
+.on-o .btn.p:hover{background:#1c1c1c;box-shadow:0 12px 24px -12px rgba(0,0,0,.6)}
+.bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--o);z-index:200}
+/* preloader */
+.pre{position:fixed;inset:0;background:var(--o);z-index:300;display:grid;place-items:center;transition:opacity .5s,visibility .5s}
+.pre.out{opacity:0;visibility:hidden}
+.pre img{width:96px;height:96px;border-radius:50%;animation:br 1.6s ease-in-out infinite}
+@keyframes br{50%{transform:scale(1.08)}}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:calc(14px + env(safe-area-inset-top,0px)) 0 14px;transition:background .3s,box-shadow .3s;color:var(--ink)}
+nav:not(.sc){color:#000}
+nav.sc{background:var(--bg);box-shadow:0 1px 0 var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--display);font-size:1.2rem;white-space:nowrap}
+.brand img{width:44px;height:44px;border-radius:50%;background:#FFFBE6}
+.links{display:flex;gap:32px;font-weight:600;font-size:.92rem}
+.links a{position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--o);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+nav:not(.sc) .links a::after{background:#000}
+.links a:hover::after,.links a.act::after{transform:scaleX(1)}
+.nr{display:flex;gap:10px;align-items:center}
+.ic{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:1.05rem;line-height:1;transition:background .25s,transform .25s}
+.ic:hover{background:var(--lime);color:#000}
+.ic:active{transform:scale(.94)}
+nav:not(.sc) .ic{background:#FFFBE6;color:#000;border-color:transparent}
+nav:not(.sc) .nr .btn.p{background:#000;color:#FFFBE6}
+.burger{display:none}
+/* hero */
+#home{min-height:100svh;padding:132px 0 72px;display:flex;align-items:center;overflow:hidden}
+.blob{position:absolute;border-radius:50%;z-index:0}
+.b1{width:480px;height:480px;background:#FFFBE6;opacity:.22;top:-160px;right:-140px}
+.b2{width:300px;height:300px;background:#FFFBE6;opacity:.28;bottom:-120px;left:-100px}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative;z-index:1;width:100%}
+h1{font-size:clamp(2.7rem,7vw,5.6rem);line-height:1.02}
+h1 span{display:inline-block;opacity:0;transform:translateY(40%);animation:up .8s var(--ease) forwards}
+h1 span:nth-child(2){animation-delay:.1s}h1 span:nth-child(3){animation-delay:.2s}
+@keyframes up{to{opacity:1;transform:none}}
+.hero p.lead{margin:26px 0 34px;color:#2a1900}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.coll{position:relative;width:100%;max-width:540px;justify-self:end;aspect-ratio:1/1.04}
+.coll .a{position:absolute;right:0;top:0;width:80%;height:88%;object-fit:cover;border-radius:var(--r);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.coll .b{position:absolute;left:0;bottom:0;width:44%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--r);border:6px solid #FFFBE6;box-shadow:0 20px 40px -22px rgba(0,0,0,.5)}
+.chip{position:absolute;background:#FFFBE6;color:#000;border-radius:16px;padding:10px 16px;font-weight:600;font-size:.8rem;line-height:1.3;box-shadow:var(--sh);display:flex;gap:10px;align-items:center}
+.chip b{font-family:var(--display);font-weight:400;font-size:1.5rem;line-height:1}
+.c1{top:10%;left:0}.c2{bottom:12%;right:4%}
+.rot{position:absolute;right:-8px;top:-18px;width:104px;height:104px;z-index:3;animation:spin 24s linear infinite;background:#FFFBE6;border-radius:50%}
+.rot text{font:700 11.5px var(--sans);letter-spacing:.2em;fill:#000}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* marquee */
+.mq{background:#000;color:#FFFBE6;padding:18px 0;overflow:hidden;white-space:nowrap}
+.mq div{display:inline-flex;gap:44px;animation:mqa 30s linear infinite;font-family:var(--display);font-size:1.5rem;will-change:transform}
+.mq i{color:var(--o);font-style:normal}
+@keyframes mqa{to{transform:translateX(-50%)}}
+/* about */
+.ag{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.stack{position:relative;height:540px}
+.stack img{position:absolute;object-fit:cover;border-radius:var(--r);box-shadow:var(--sh)}
+.stack .i1{width:68%;height:80%;left:0;top:0}
+.stack .i2{width:50%;height:50%;right:0;bottom:0;border:6px solid var(--bg)}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.vm div{background:var(--lime);color:#000;border-radius:20px;padding:22px}
+.vm h3{font-size:1.2rem;margin-bottom:8px}
+.vm p{margin:0;color:rgba(0,0,0,.78);font-size:.93rem}
+/* breathe */
+#breathe{background:#000;--ink:#FFFBE6;--mute:#cdc9b3;--bg:#000;color:#FFFBE6;text-align:center;overflow:hidden}
+.orb{width:min(260px,66vw);aspect-ratio:1;margin:44px auto;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 35% 30%,var(--lime),var(--o));box-shadow:0 0 0 16px rgba(213,237,159,.1),0 0 0 36px rgba(213,237,159,.05);transition:transform 4s ease-in-out;color:#000;font-family:var(--display);font-size:1.5rem;will-change:transform}
+#breathe p{color:var(--mute);max-width:50ch;margin:0 auto 28px}
+/* classes */
+.tabs{display:inline-flex;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px;margin:32px 0 36px;position:relative}
+.tabs button{position:relative;z-index:1;border:0;background:none;padding:12px 26px;min-height:44px;border-radius:99px;font:600 .95rem var(--sans);color:var(--mute);cursor:pointer;transition:color .3s;white-space:nowrap}
+.tabs button.on{color:#000}
+.tabs .ind{position:absolute;top:6px;bottom:6px;left:6px;border-radius:99px;background:var(--o);transition:transform .35s var(--ease),width .35s var(--ease)}
+.panel{display:none;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:32px;padding:20px;box-shadow:var(--sh)}
+.panel.on{display:grid;animation:fi .5s var(--ease)}
+@keyframes fi{from{opacity:0;transform:translateY(16px)}}
+.panel img{width:100%;height:420px;object-fit:cover;border-radius:22px}
+.panel .n{font-family:var(--display);font-size:4rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.panel h3{font-size:2.2rem;margin:8px 0 12px}
+.panel p{color:var(--mute);margin:0}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 26px}
+.tags span{background:var(--lime);color:#000;border-radius:99px;padding:6px 14px;font-size:.8rem;font-weight:600}
+/* benefits */
+#manfaat{background:var(--band)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);border-color:var(--o);box-shadow:var(--sh)}
+.card b{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--lime);color:#000;font-family:var(--display);font-weight:400;font-size:1.05rem;margin-bottom:20px}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{margin:0;color:var(--mute);font-size:.94rem}
+/* gallery */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px;margin-top:48px}
+.bento figure{margin:0;border-radius:20px;overflow:hidden;cursor:zoom-in;position:relative;background:var(--band)}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.bento figure:hover img{transform:scale(1.05)}
+.bento figure::after{content:"+";position:absolute;right:14px;bottom:14px;width:40px;height:40px;border-radius:50%;background:var(--o);color:#000;display:grid;place-items:center;font-weight:600;font-size:1.3rem;opacity:0;transform:scale(.6);transition:.25s}
+.bento figure:hover::after{opacity:1;transform:none}
+.w2{grid-column:span 2}.h2{grid-row:span 2}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:250;display:none;place-items:center;padding:24px;cursor:zoom-out}
+.lb.on{display:grid}.lb img{max-height:88vh;border-radius:16px;animation:fi .35s}
+/* faq */
+#faq{padding-top:24px}
+.faq{max-width:820px;margin:44px auto 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:12px;padding:0 24px;transition:border-color .25s}
+details:hover{border-color:color-mix(in srgb,var(--o) 60%,var(--line))}
+details[open]{border-color:var(--o)}
+summary{list-style:none;cursor:pointer;padding:20px 0;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center;line-height:1.45}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--lime);color:#000;display:grid;place-items:center;font-size:1.25rem;font-weight:400;line-height:1;transition:transform .3s var(--ease),background .3s}
+details[open] summary::after{transform:rotate(45deg);background:var(--o)}
+.ans{margin:0 0 22px;color:var(--mute)}.ans ul{margin:8px 0 0;padding-left:1.2em}.ans strong{color:var(--ink)}
+/* contact */
+#kontak{padding-top:40px}
+.cbox{border-radius:36px;padding:72px 40px;text-align:center;position:relative;overflow:hidden}
+.cbox::before,.cbox::after{content:"";position:absolute;border-radius:50%}
+.cbox::before{width:300px;height:300px;top:-130px;left:-90px;background:#FFFBE6;opacity:.3}
+.cbox::after{width:220px;height:220px;bottom:-90px;right:-60px;background:#FFFBE6;opacity:.4}
+.cbox>*{position:relative}
+.cbox p{color:#2a1900;max-width:52ch;margin:18px auto 30px}
+.info{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px;font-size:.9rem}
+.info span{background:#FFFBE6;color:#000;border-radius:99px;padding:9px 18px}
+.cbox .gm{margin-top:24px}
+footer{background:#000;color:#FFFBE6;text-align:center;padding:30px 24px calc(30px + env(safe-area-inset-bottom,0px));font-size:.88rem;margin-top:104px}
+.wa{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:90;width:56px;height:56px;border-radius:50%;background:var(--o);color:#000;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:transform .25s var(--ease)}
+.wa:hover{transform:translateY(-3px)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (max-width:1024px){.links{gap:22px}.ag{gap:48px}.hg{gap:36px}}
+@media (max-width:900px){
+.links,.nr .btn{display:none}.burger{display:block}
+nav.open{background:var(--bg)}
+nav.open:not(.sc){color:var(--ink)}
+nav.open .links{display:flex;flex-direction:column;position:absolute;top:100%;left:16px;right:16px;background:#FFFBE6;color:#000;padding:14px 24px;border-radius:20px;box-shadow:0 20px 40px -18px rgba(0,0,0,.4);gap:0}
+nav.open .links a{padding:14px 0;border-bottom:1px solid rgba(0,0,0,.1)}nav.open .links a:last-child{border:0}
+nav.open .links a::after{display:none}
+nav.open .links a.act{color:#B35F00}
+.hg,.ag,.panel{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.bento{grid-template-columns:1fr 1fr}
+.coll{justify-self:center;max-width:460px}.bento figure:nth-child(5){grid-column:span 2}
+#home{min-height:0;padding:120px 0 64px}
+.stack{height:440px}.panel img{height:300px}section{padding:72px 0}footer{margin-top:72px}.panel{gap:28px}}
+@media (max-width:560px){.wrap{padding:0 20px}.grid,.vm{grid-template-columns:1fr}.cbox{padding:56px 22px;border-radius:28px}.bento{grid-auto-rows:150px;gap:10px}
+.tabs button{padding:10px 16px;font-size:.88rem}.panel h3{font-size:1.9rem}.panel{padding:14px;border-radius:26px}
+.stack{height:380px}.cta .btn{flex:1 1 100%}.brand{font-size:1.05rem}.brand img{width:40px;height:40px}details{padding:0 18px}.mq div{font-size:1.25rem}
+.chip{font-size:.74rem;padding:8px 12px}.chip b{font-size:1.25rem}.rot{width:84px;height:84px;right:-4px}}
+@media (max-width:380px){.tabs button{padding:10px 12px;font-size:.82rem}.brand{font-size:.95rem;gap:8px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,h1 span{opacity:1;transform:none}}
+</style>
 </head>
 <body>
+<div class="pre" id="pre"><img src="logo-c02studio-sm.png" width="96" height="96" alt="Logo C02 Studio"></div>
+<div class="bar" id="bar"></div>
 
-  <header class="navbar">
-    <div class="navbar-container">
-      <a href="#hero" class="navbar-brand">
-        <img src="logo c02studio.jpeg" alt="Logo C02 Studio Sanggar Senam" class="brand-logo">
-      </a>
-
-    
-      <nav class="navbar-menu" aria-label="Navigasi Utama">
-        <ul class="nav-list">
-          <li class="nav-item"><a href="#hero" class="nav-link">Beranda</a></li>
-          <li class="nav-item"><a href="#tentang" class="nav-link">Tentang Kami</a></li>
-          <li class="nav-item"><a href="#manfaat" class="nav-link">Keunggulan</a></li>
-          <li class="nav-item"><a href="#program" class="nav-link">Program Kelas</a></li>
-          <li class="nav-item"><a href="#gallery" class="nav-link">Galeri</a></li>
-          <li class="nav-item"><a href="#FAQ" class="nav-link">FAQ</a></li>
-        </ul>
-      </nav>
-
-      <div class="navbar-actions">
-        <a href="#contact" class="btn-cta">Hubungi Kami</a>
-        <button class="navbar-toggle" type="button" aria-label="Buka Menu" aria-expanded="false">
-          <span class="hamburger-icon"></span>
-        </button>
-      </div>
-    </div>
-  </header>
+<nav id="nav"><div class="wrap">
+<a href="#home" class="brand"><img src="logo-c02studio-sm.png" width="96" height="96" alt="Logo C02 Studio">C02 Studio</a>
+<div class="links"><a href="#tentang">Tentang</a><a href="#kelas">Kelas</a><a href="#manfaat">Manfaat</a><a href="#galeri">Galeri</a><a href="#faq">FAQ</a></div>
+<div class="nr"><button class="ic" id="theme" aria-label="Ganti tema">◐</button><a class="btn p" href="#kontak">Gabung Sekarang</a><button class="ic burger" id="bg" aria-label="Menu">☰</button></div>
+</div></nav>
 
 <main>
-  <section id="hero">
-    <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.7;
-    }
-
-    /* Hero */
-    .hero {
-      padding: 80px 24px;
-    }
-
-    .hero-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    /* Kolom teks */
-    .hero-text h2 {
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
-
-    .hero-text h1 {
-      font-size: 44px;
-      line-height: 1.2;
-      margin-bottom: 24px;
-    }
-
-    .hero-text p {
-      margin-bottom: 16px;
-      max-width: 60ch;
-    }
-
-    .hero-text .penutup {
-      font-weight: bold;
-      margin-top: 24px;
-    }
-
-    .tagline {
-      margin-top: 8px;
-    }
-
-    /* Tombol */
-    .hero-buttons {
-      margin-top: 32px;
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 12px 24px;
-      text-decoration: none;
-      border: 1px solid;
-    }
-
-    /* Kolom gambar (placeholder) */
-    .hero-image {
-      border: 1px solid;
-      min-height: 420px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
-    }
-
-    /* Mobile */
-    @media (max-width: 800px) {
-      .hero {
-        padding: 48px 20px;
-      }
-
-      .hero-container {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
-
-      .hero-text h1 {
-        font-size: 32px;
-      }
-
-      .hero-image {
-        min-height: 240px;
-        order: -1;
-      }
-    }
-  </style>
-</head>
-<body>
-
-  <section class="hero" id="hero">
-    <div class="hero-container">
-
-      <div class="hero-text">
-        <h2>Tentang CO2 Studio</h2>
-        <h1>More Than Just a Place to Exercise.</h1>
-
-        <p>CO2 Studio hadir sebagai ruang untuk bergerak, menjaga kebugaran, dan menemukan keseimbangan antara tubuh dan pikiran.</p>
-
-        <p>Kami percaya bahwa hidup sehat bukan hanya tentang aktivitas fisik, tetapi juga tentang bagaimana kita menikmati setiap gerakan, membangun energi positif, dan menciptakan kualitas hidup yang lebih baik.</p>
-
-        <p>Dengan suasana yang nyaman dan lingkungan yang positif, CO2 Studio menghadirkan berbagai aktivitas kebugaran, mulai dari Yoga, Aerobic, Zumba, serta beragam kelas aktivitas lainnya yang dirancang untuk mendukung gaya hidup aktif dan sehat.</p>
-
-        <p>Kami ingin setiap orang merasa nyaman untuk memulai, berkembang, dan menikmati perjalanan kebugarannya masing-masing.</p>
-
-        <p>Karena bagi kami, setiap gerakan memiliki arti, setiap langkah membawa perubahan, dan setiap individu berhak merasakan hidup yang lebih sehat dan bahagia.</p>
-
-        <p class="penutup">CO2 Studio – Breathe, Move, Feel Good.</p>
-        <p class="tagline">Find Your Balance. Enjoy Every Movement.</p>
-
-        <div class="hero-buttons">
-          <a href="#daftar" class="btn">Daftar Sekarang</a>
-          <a href="#jadwal" class="btn">Lihat Jadwal</a>
-        </div>
-      </div>
-
-      <div class="hero-image">
-        <img src="fotbar4.jpeg" alt="">
-      </div>
-
-    </div>
-  </section>
-   <section id="tentang">
-
-  <h2>Tentang C02 Studio</h2>
-  <p>
-    C02 Studio adalah sanggar senam aesthetic yang berdiri sejak 21 Februari 2021 dan
-    berlokasi di Pesona Mustika, Kelapa Dua, Padurenan, Bekasi. Kami percaya
-    bahwa olahraga seharusnya terasa menyenangkan, bukan beban. Karena itu
-    semboyan kami sederhana: <em>Healthy &amp; Fun</em>.
-  </p>
-
-  <h3>Cerita Kami</h3>
-  <p>
-    Semua bermula dari keinginan untuk punya tempat berolahraga yang dekat,
-    hangat, dan tidak membuat canggung. Di C02 Studio, kamu tidak perlu jago
-    dulu untuk bergabung. Cukup datang, ikuti irama, dan nikmati prosesnya
-    bersama teman-teman baru.
-  </p>
-
-  <h3>Kelas Kami</h3>
-  <ul>
-    <li>
-      <strong>Yoga</strong> &ndash; Peregangan dan pernapasan untuk melemaskan
-      tubuh, menenangkan pikiran, dan melatih keseimbangan.
-    </li>
-    <li>
-      <strong>Aerobic</strong> &ndash; Gerakan berirama diiringi musik untuk
-      menjaga stamina dan jantung tetap sehat.
-    </li>
-    <li>
-      <strong>Trampoline</strong> &ndash; Latihan melompat yang seru, membakar
-      kalori, dan ringan di sendi.
-    </li>
-  </ul>
-
-  <h3>Visi</h3>
-  <p>
-    Menjadi sanggar senam yang membuat banyak orang rutin bergerak, merasa
-    bugar, dan bahagia.
-  </p>
-
-  <h3>Misi</h3>
-  <ol>
-    <li>Menyediakan kelas senam yang menyenangkan dan mudah diikuti.</li>
-    <li>Mendorong gaya hidup aktif dan sehat di lingkungan sekitar.</li>
-    <li>Membangun komunitas yang saling menyemangati.</li>
-  </ol>
-
-  <h3>Kenapa Pilih C02 Studio?</h3>
-  <ul>
-    <li>Suasana ramah dan santai.</li>
-    <li>Pilihan kelas yang bervariasi.</li>
-    <li>Lokasi mudah dijangkau di Bekasi.</li>
-    <li>Olahraga yang seru, bukan membosankan.</li>
-  </ul>
-
-  <h3>Lokasi &amp; Kontak</h3>
-  <address>
-    Pesona Mustika No. C02, Kelapa Dua, Padurenan, Bekasi<br>
-    WhatsApp: <a href="https://wa.me/6281578747446">081578747446</a><br>
-    Instagram: C02 Studio
-  </address>
-
-</section>
-
-
-<section id="manfaat" class="benefits-section py-5">
-  <div class="container py-lg-4">
-
-    <!-- Heading -->
-    <div class="text-center mb-5">
-      <span class="benefits-label">WHY CHOOSE US</span>
-      <h2 class="benefits-title mt-2">
-        Manfaat Bergabung dengan
-        <span>C02 Studio</span>
-      </h2>
-      <p class="benefits-description mx-auto">
-        Jadikan olahraga sebagai bagian dari gaya hidup sehat
-        dan rasakan manfaat positifnya bersama C02 Studio.
-      </p>
-    </div>
-
-    <!-- Benefits Cards -->
-    <div class="row g-4">
-
-      <div class="col-md-6 col-lg-4">
-        <div class="benefit-card h-100">
-          <div class="benefit-number">01</div>
-          <div class="benefit-icon">
-            <i class="bi bi-heart-pulse"></i>
-          </div>
-          <h5>Tubuh Lebih Bugar</h5>
-          <p>
-            Membantu menjaga kebugaran tubuh melalui
-            aktivitas olahraga yang dilakukan secara rutin.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <div class="benefit-card h-100">
-          <div class="benefit-number">02</div>
-          <div class="benefit-icon">
-            <i class="bi bi-person-arms-up"></i>
-          </div>
-          <h5>Meningkatkan Fleksibilitas</h5>
-          <p>
-            Gerakan yoga membantu melatih kelenturan
-            tubuh dan menjaga ruang gerak sendi.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <div class="benefit-card h-100">
-          <div class="benefit-number">03</div>
-          <div class="benefit-icon">
-            <i class="bi bi-activity"></i>
-          </div>
-          <h5>Menjaga Kesehatan Jantung</h5>
-          <p>
-            Latihan aerobic membantu meningkatkan
-            kebugaran jantung dan paru-paru.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <div class="benefit-card h-100">
-          <div class="benefit-number">04</div>
-          <div class="benefit-icon">
-            <i class="bi bi-lightning-charge"></i>
-          </div>
-          <h5>Melatih Keseimbangan</h5>
-          <p>
-            Aktivitas trampoline membantu melatih
-            koordinasi dan keseimbangan tubuh.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <div class="benefit-card h-100">
-          <div class="benefit-number">05</div>
-          <div class="benefit-icon">
-            <i class="bi bi-emoji-smile"></i>
-          </div>
-          <h5>Mengurangi Stres</h5>
-          <p>
-            Aktivitas fisik dapat membantu memperbaiki
-            suasana hati dan membuat pikiran lebih rileks.
-          </p>
-        </div>
-      </div>
-
-      <div class="col-md-6 col-lg-4">
-        <div class="benefit-card h-100">
-          <div class="benefit-number">06</div>
-          <div class="benefit-icon">
-            <i class="bi bi-people"></i>
-          </div>
-          <h5>Membangun Kebersamaan</h5>
-          <p>
-            Berolahraga bersama membuka kesempatan
-            untuk bertemu teman baru dan membangun relasi.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<!-- PROGRAM KELAS -->
-<section id="program">
-    <div class="container">
-
-        <div class="text-center">
-            <span>OUR CLASSES</span>
-            <h2>Program Kelas C02 Studio</h2>
-
-            <p>
-                Saat ini C02 Studio menyediakan tiga pilihan kelas,
-                yaitu Yoga, Aerobic, dan Trampoline. Setiap kelas
-                dirancang untuk memberikan pengalaman olahraga
-                yang menyenangkan dengan aktivitas dan gerakan
-                yang berbeda.
-            </p>
-        </div>
-
-        <div class="row g-4">
-
-            <!-- YOGA -->
-            <div class="col-md-6 col-lg-4">
-                <div class="class-card">
-                    <div class="class-content">
-                        <span>01 / YOGA</span>
-                        <h3>Yoga</h3>
-
-                        <p>
-                            Kelas dengan gerakan peregangan dan
-                            teknik pernapasan untuk melatih
-                            fleksibilitas, keseimbangan, serta
-                            ketenangan tubuh dan pikiran.
-                        </p>
-
-                        <a href="#contact">
-                            Informasi Kelas
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- TRAMPOLINE -->
-            <div class="col-md-6 col-lg-4">
-                <div class="class-card">
-                    <div class="class-content">
-                        <span>02 / TRAMPOLINE</span>
-                        <h3>Trampoline</h3>
-
-                        <p>
-                            Aktivitas olahraga menggunakan mini
-                            trampoline dengan gerakan dinamis
-                            yang menyenangkan untuk melatih
-                            koordinasi dan kebugaran tubuh.
-                        </p>
-
-                        <a href="#contact">
-                            Informasi Kelas
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- AEROBIC -->
-            <div class="col-md-6 col-lg-4">
-                <div class="class-card">
-                    <div class="class-content">
-                        <span>03 / AEROBIC</span>
-                        <h3>Aerobic</h3>
-
-                        <p>
-                            Olahraga dengan gerakan energik
-                            mengikuti irama musik untuk membantu
-                            meningkatkan stamina dan menjaga
-                            kebugaran tubuh.
-                        </p>
-
-                        <a href="#contact">
-                            Informasi Kelas
-                            <i class="bi bi-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-        <div class="text-center mt-5">
-            <p>
-                Ingin mengetahui informasi lebih lanjut
-                tentang kelas kami?
-            </p>
-
-            <a href="https://wa.me/6281578747446"
-               target="_blank"
-               rel="noopener noreferrer">
-                Hubungi Kami
-            </a>
-        </div>
-
-    </div>
-</section>
-
-
-        <section id="gallery">
-            <h3>Galeri Kami</h3>
-          <div class="container mx-auto">
-        <section class="splide" id="gallery" aria-label="Galeri kami">
-            <h3 class="text-center" id="carousel-heading">Galeri Kami</h3>
-            <img src="fasilitas1.png" alt="" style="max-width: 540px;">
-            <img src="fasilitas2.png" alt="" style="max-width: 540px;">
-            <img src="fasilitas3.jpeg" alt="" style="max-width: 540px;">
-            <img src="fasilitas4.jpeg" alt="" style="max-width: 540px;">
-            <img src="yoga1.png" alt="" style="max-width: 540px;">
-            <img src="fotbar1.jpeg" alt="" style="max-width: 540px;">
-            <img src="fotbar2.jpeg" alt="" style="max-width: 540px;">
-            <img src="fotbar3.jpeg" alt="" style="max-width: 540px;">
-            <img src="fotbar4.jpeg" alt="" style="max-width: 540px;">
-            <img src="fotbar5.jpeg" alt="" style="max-width: 540px;">
-          </div>
-        </section>
-        <section id="FAQ">
-            <h3 class="text-center">FAQ</h3>
-            <p class="text-center">Berikut adalah beberapa pertanyaan yang sering diajukan.</p>
-            <div class="container">
-                <div class="row">
-                       <div class="accordion mb-5 mx-auto" style="max-width: 720px;" id="kiri">
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                  Apa itu C02 Studio?
-                                </button>
-                              </h2>
-                              <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  <strong>CO2 Studio</strong> merupakan tempat untuk berolahraga, menjaga kebugaran, meningkatkan kesehatan, dan membangun gaya hidup aktif melalui berbagai kegiatan olahraga dalam suasana yang nyaman dan menyenangkan.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                  Kelas apa saja yang tersedia di C02 Studio?
-                                </button>
-                              </h2>
-                              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  <strong>C02 Studio menyediakan berbagai pilihan kelas</strong>, antara lain: 
-                                  <ul>
-                                    <li>Kelas Yoga,</li>
-                                    <li>Kelas Aerobic,</li>
-                                    <li>Kelas Zumba, dan</li>
-                                    <li>Program kebugaran lainnya sesuai jadwal dan program studio.</li>
-                                  </ul>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                Apakah kelas terbuka untuk pemula?
-                                </button>
-                              </h2>
-                              <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                Tentu! Kelas CO2 Studio terbuka untuk pemula maupun peserta yang sudah berpengalaman. Peserta dapat mengikuti latihan dengan menyesuaikan kemampuan masing-masing.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="true" aria-controls="collapseFour">
-                                  Apakah setiap kelas dipandu instruktur?
-                                </button>
-                              </h2>
-                              <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  Ya. Setiap kelas dipandu oleh instruktur sesuai jenis kegiatan dan program yang berlangsung.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-                                 Bagaimana cara mengetahui lokasi CO2 Studio?
-                                </button>
-                              </h2>
-                              <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  Untuk mendapatkan informasi alamat lengkap dan petunjuk lokasi, silakan menghubungi admin CO2 Studio.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix   ">
-                                Apakah C02 Studio menyediakan layanan sewa tempat?
-                                </button>
-                              </h2>
-                              <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                <strong>Ya. CO2 Studio menyediakan fasilitas sewa tempat untuk berbagai kegiatan</strong>, seperti:
-                                    <ul>
-                                        <li>Kegiatan olahraga dan kebugaran,</li>
-                                        <li>Kelas Yoga, Aerobic, dan Zumba,</li>
-                                        <li>Kegiatan komunitas,</li>
-                                        <li>Workshop dan Pelatihan, dan</li>
-                                        <li>Kegiatan lainnya sesuai ketentuan studio.</li>
-                                    </ul>
-                                    Untuk informasi harga sewa, ketersediaan jadwal, dan ketentuan penggunaan tempat, silakan menghubungi admin CO2 Studio.
-                                </div>
-                              </div>
-                            </div> 
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="true" aria-controls="collapseOne">
-                                  Bagaimana cara mendaftar menjadi member C02 Studio?
-                                </button>
-                              </h2>
-                              <div id="collapseSeven" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  Pendaftaran dapat dilakukan melalui WhatsApp admin atau langsung datang ke studio. Admin akan membantu memberikan informasi mengenai pilihan kelas, jadwal, dan paket keanggotaan.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseTwo">
-                                 Bagaimana sistem pembayaran di CO2 Studio?
-                                </button>
-                              </h2>
-                              <div id="collapseEight" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  <strong>CO2 Studio menyediakan sistem pembayaran yang fleksibel </strong>dengan beberapa pilihan: 
-                                  <ul>
-                                    <li>Per Class: Pembayaran untuk satu kali mengikuti kelas;</li>
-                                    <li>Package: Paket berdasarkan jumlah kunjungan kelas;</li>
-                                    <li>Monthly Membership: Keanggotaan dengan masa berlaku bulanan; dan</li>
-                                    <li>Special Package: Paket khusus atau promo sesuai program yang tersedia.</li>
-                                  </ul>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseThree">
-                                Apakah bisa mengikuti kelas tanpa menjadi member bulanan?
-                                </button>
-                              </h2>
-                              <div id="collapseNine" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                    Bisa. Peserta dapat memilih pembayaran per kelas atau paket kunjungan sesuai ketentuan yang berlaku.</div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTen" aria-expanded="true" aria-controls="collapseOne">
-                                  Apakah paket keanggotaan bisa dipindahtangankan?
-                                </button>
-                              </h2>
-                              <div id="collapseTen" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  Ketentuan pemindahtanganan paket mengikuti kebijakan CO2 Studio. Silakan menghubungi admin untuk informasi lebih lanjut.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEleven" aria-expanded="false" aria-controls="collapseTwo">
-                                  Apakah tersedia trial class atau kelas percobaan?
-                                </button>
-                              </h2>
-                              <div id="collapseEleven" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                  Silakan menghubungi admin untuk mengetahui ketersediaan program trial class beserta ketentuannya.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwelve" aria-expanded="false" aria-controls="collapseThree">
-                                Bagaimana cara mengetahui jadwal kelas?
-                                </button>
-                              </h2>
-                              <div id="collapseTwelve" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                Informasi jadwal kelas Yoga, Aerobic, Zumba, dan kegiatan lainnya dapat diperoleh melalui WhatsApp admin atau media sosial resmi CO2 Studio.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThirdteen" aria-expanded="false" aria-controls="collapseThree">
-                                Apakah kelas terbuka untuk pemula?
-                                </button>
-                              </h2>
-                              <div id="collapseThirdteen" class="accordion-collapse collapse" data-bs-parent="#kiri">
-                                <div class="accordion-body">
-                                Tidak selalu. CO2 Studio menerapkan dua sistem kehadiran: 
-                                <ul>
-                                  <li>Booking Class: Peserta melakukan reservasi terlebih dahulu untuk memastikan ketersediaan tempat; dan</li>
-                                  <li>Walk-In: Peserta dapat langsung datang tanpa booking selama kuota kelas masih tersedia.</li>
-                                </ul>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFourteen" aria-expanded="true" aria-controls="collapseFourteen">
-                                  Bagaimana cara melakukan booking kelas?
-                                </button>
-                              </h2>
-                              <div id="collapseFourteen" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Peserta cukup menghubungi admin dengan menyampaikan:
-                                  <ul>
-                                    <li>Nama peserta,</li>
-                                    <li>Jenis kelas yang ingin diikuti,</li>
-                                    <li>Tanggal dan jam kelas yang diinginkan, dan</li>
-                                    <li>Jumlah peserta (jika lebih dari satu orang).</li>
-                                  </ul>
-                                  Admin akan memeriksa ketersediaan tempat dan memberikan konfirmasi booking.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFifthteen" aria-expanded="false" aria-controls="collapseFifthteen">
-                                  Apakah bisa langsung datang tanpa booking?
-                                </button>
-                              </h2>
-                              <div id="collapseFifthteen" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Bisa. Namun, peserta disarankan menghubungi admin terlebih dahulu untuk memastikan kelas masih memiliki kuota.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSixteen" aria-expanded="false" aria-controls="collapseSixteen">
-                                Bagaimana jika sudah booking tetapi tidak bisa hadir?
-                                </button>
-                              </h2>
-                              <div id="collapseSixteen" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                Peserta diharapkan segera menginformasikan pembatalan kepada admin agar tempat dapat diberikan kepada peserta lain. Ketentuan pembatalan dan penggantian jadwal mengikuti kebijakan paket yang digunakan.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeventeen" aria-expanded="true" aria-controls="collapseSeventeen">
-                                  Apakah member bisa mengikuti lebih dari satu jenis kelas?
-                                </button>
-                              </h2>
-                              <div id="collapseSeventeen" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Bisa, selama paket yang dipilih mencakup kelas tersebut dan jadwal serta kuota memungkinkan.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEighteen" aria-expanded="false" aria-controls="collapseEighteen">
-                                 Apa yang perlu dibawa saat mengikuti kelas?
-                                </button>
-                              </h2>
-                              <div id="collapseEighteen" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Peserta <strong>disarankan</strong> membawa:
-                                  <ul>
-                                    <li>Pakaian olahraga yang nyaman,</li>
-                                    <li>Handuk Kecil,</li>
-                                    <li>Air minum, dan</li>
-                                    <li>Matras Yoga pribadi apabila diperlukan.</li>
-                                  </ul>
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNineteen" aria-expanded="false" aria-controls="collapseNineteen">
-                                Apakah CO2 Studio menyediakan matras Yoga?
-                                </button>
-                              </h2>
-                              <div id="collapseNineteen" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                Ketersediaan matras dapat dikonfirmasi kepada admin sebelum mengikuti kelas.
-                                </div>
-                              </div>
-                            </div> 
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwenty" aria-expanded="true" aria-controls="collapseTwenty">
-                                  Apakah Yoga, Aerobic, dan Zumba cocok untuk semua usia?
-                                </button>
-                              </h2>
-                              <div id="collapseTwenty" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Kegiatan dapat disesuaikan dengan kemampuan fisik peserta. Bagi peserta dengan kondisi kesehatan tertentu, disarankan berkonsultasi dengan tenaga kesehatan sebelum mengikuti latihan.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwentyOne" aria-expanded="false" aria-controls="collapseTwentyOne">
-                                 Apakah aman untuk peserta yang baru mulai berolahraga?
-                                </button>
-                              </h2>
-                              <div id="collapseTwentyOne" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Tentu. Peserta pemula dapat mengikuti kelas dengan menyesuaikan intensitas latihan dan mengikuti arahan instruktur.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwentyTwo" aria-expanded="false" aria-controls="collapseTwentyTwo">
-                                Apa yang harus dilakukan jika merasa pusing atau kelelahan saat latihan?
-                                </button>
-                              </h2>
-                              <div id="collapseTwentyTwo" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                    Segera hentikan latihan, beristirahat, dan informasikan kepada instruktur.
-                                  </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwentyThree" aria-expanded="true" aria-controls="collapseTwentyThree">
-                                  Apa manfaat mengikuti kelas secara rutin?
-                                </button>
-                              </h2>
-                              <div id="collapseTwentyThree" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Olahraga secara rutin dapat membantu meningkatkan kebugaran, fleksibilitas, kekuatan otot, koordinasi tubuh, serta menjaga kesehatan secara keseluruhan.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwentyFour" aria-expanded="false" aria-controls="collapseTwentyFour">
-                                  Apakah tersedia fasilitas ruang ganti dan parkir?
-                                </button>
-                              </h2>
-                              <div id="collapseTwentyFour" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                  Ya, CO2 Studio menyediakan fasilitas ruang ganti dan area parkir untuk kenyamanan peserta.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwentyFive" aria-expanded="false" aria-controls="collapseTwentyFive">
-                                Berapa menit sebelum kelas sebaiknya datang?
-                                </button>
-                              </h2>
-                              <div id="collapseTwentyFive" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                Peserta disarankan datang sekitar 10-15 menit sebelum kelas dimulai untuk melakukan persiapan, registrasi, dan pemanasan ringan.
-                                </div>
-                              </div>
-                            </div>
-                            <div class="accordion-item">
-                              <h2 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwentySix" aria-expanded="false" aria-controls="collapseTwentySix">
-                                Apakah bisa langsung datang ke kelas tanpa booking terlebih dahulu?
-                                </button>
-                              </h2>
-                              <div id="collapseTwentySix" class="accordion-collapse collapse" data-bs-parent="#kanan">
-                                <div class="accordion-body">
-                                Bisa. Namun, peserta disarankan menghubungi admin terlebih dahulu untuk memastikan kelas masih memiliki kuota.
-                                </div>
-                              </div>
-                            </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-
-
-    <footer id="contact" class="site-footer">
-    <div class="footer-container">
-      
-      <!-- Kolom 1: Informasi Sanggar & Sosial Media -->
-      <div class="footer-col">
-        <h3>C02 Studio</h3>
-        <p>Sanggar Senam profesional untuk kesehatan dan kebugaran tubuh Anda. Bergabunglah dengan kelas kami sekarang!</p>
-        <div class="social-links">
-          <a href="https://instagram.com/c02studio_bekasi" target="_blank" rel="noopener noreferrer" class="social-link">
-            Instagram: @c02studio_bekasi
-          </a>
-        </div>
-      </div>
-
-      <!-- Kolom 2: Kontak Langsung -->
-      <div class="footer-col">
-        <h3>Hubungi Kami</h3>
-        <ul class="contact-info-list">
-          <li>
-            <strong>WhatsApp:</strong> 
-            <a href="https://wa.me/6281578747446" target="_blank" rel="noopener noreferrer">+62 815-7874-7446</a>
-          </li>
-          <li>
-            <strong>Email:</strong> 
-            <a href="mailto:c02business125@gmail.com">c02business125@gmail.com</a>
-          </li>
-        </ul>
-      </div>
-
-      <!-- Kolom 3: Lokasi / Google Maps -->
-      <div class="footer-col footer-map-col">
-        <h3>Lokasi Kami</h3>
-        <div class="map-responsive">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.6611656402333!2d107.01419927708936!3d-6.308169161738281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69914a7f1ddecd%3A0x595158a81c028c0f!2sC02%20STUDIO!5e0!3m2!1sen!2sid!4v1796005807545!5m2!1sen!2sid" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Copyright Bar -->
-    <div class="footer-bottom">
-      <p>© 2026 C02 Studio Sanggar Senam. All rights reserved.</p>
-    </div>
-  </footer>
-    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+<section id="home" class="hero on-o"><div class="blob b1"></div><div class="blob b2"></div>
+<div class="wrap hg">
+<div>
+<div class="eyebrow">Sanggar Senam · Bekasi</div>
+<h1><span>Breathe.</span> <span>Move.</span> <span><em>Feel Good.</em></span></h1>
+<p class="lead">C02 Studio adalah ruang untuk bergerak, bernapas, dan menemukan keseimbangan. Yoga, Aerobic, dan Trampoline dalam suasana hangat, tanpa perlu jago dulu.</p>
+<div class="cta"><a class="btn p" href="#kontak">Mulai Kelas Pertama →</a><a class="btn s" href="#kelas">Lihat Kelas</a></div>
+</div>
+<div class="coll">
+<svg class="rot" viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#cp">HEALTHY &amp; FUN • HEALTHY &amp; FUN •</textPath></text><circle cx="60" cy="60" r="9" fill="#FF9100"/></svg>
+<img class="a" src="fotbar3.jpeg" alt="Member C02 Studio berfoto bersama di depan neon" fetchpriority="high">
+<img class="b" src="fotbar1.jpeg" alt="Keseruan kelas senam C02 Studio">
+<div class="chip c1"><b>2021</b>Sejak<br>21 Februari</div>
+<div class="chip c2"><b>3</b>Kelas<br>Seru</div>
+</div>
+</div></section>
+
+<div class="mq" aria-hidden="true"><div><span>Yoga</span><i>✺</i><span>Aerobic</span><i>✺</i><span>Trampoline</span><i>✺</i><span>Healthy &amp; Fun</span><i>✺</i><span>Yoga</span><i>✺</i><span>Aerobic</span><i>✺</i><span>Trampoline</span><i>✺</i><span>Healthy &amp; Fun</span><i>✺</i></div></div>
+
+<section id="tentang"><div class="wrap ag">
+<div class="stack rv"><img class="i1" src="fasilitas3.jpeg" alt="Studio C02 dengan mural hijau dan oranye" loading="lazy" decoding="async"><img class="i2" src="fotbar5.jpeg" alt="Selfie member C02 Studio" loading="lazy" decoding="async"></div>
+<div class="rv">
+<div class="eyebrow">Tentang Kami</div>
+<h2>Lebih dari sekadar tempat <em>berolahraga.</em></h2>
+<p class="lead" style="margin-top:22px">Berdiri sejak 21 Februari 2021 di Pesona Mustika, Kelapa Dua, Padurenan, Bekasi. Semua bermula dari keinginan punya tempat berolahraga yang dekat, hangat, dan tidak membuat canggung. Cukup datang, ikuti irama, dan nikmati prosesnya bersama teman-teman baru.</p>
+<div class="vm"><div><h3>Visi</h3><p>Sanggar senam yang membuat banyak orang rutin bergerak, merasa bugar, dan bahagia.</p></div><div><h3>Misi</h3><p>Kelas yang menyenangkan, gaya hidup aktif di sekitar kita, dan komunitas yang saling menyemangati.</p></div></div>
+</div></div></section>
+
+<section id="breathe"><div class="wrap">
+<div class="eyebrow">Coba Sekarang</div>
+<h2>Tarik napas dulu, yuk.</h2>
+<div class="orb" id="orb"><span id="bt">Siap?</span></div>
+<p>Ikuti lingkaran: tarik napas 4 detik, tahan sebentar, lalu hembuskan perlahan. Itulah awal dari setiap kelas di C02 Studio.</p>
+<button class="btn p" id="bs">Mulai Bernapas</button>
+</div></section>
+
+<section id="kelas"><div class="wrap">
+<div class="eyebrow rv">Program Kelas</div>
+<h2 class="rv">Pilih gerakan yang <em>cocok</em> untukmu.</h2>
+<div class="tabs rv" id="tabs"><span class="ind"></span><button class="on">Yoga</button><button>Trampoline</button><button>Aerobic</button></div>
+<div class="panel on rv"><img src="yoga1.png" alt="Kelas yoga di C02 Studio" loading="lazy" decoding="async"><div><div class="n">01</div><h3>Yoga</h3><p>Peregangan dan teknik pernapasan untuk melatih fleksibilitas, keseimbangan, serta ketenangan tubuh dan pikiran.</p><div class="tags"><span>Fleksibel</span><span>Tenang</span><span>Seimbang</span></div><a class="btn p" href="#kontak">Tanya Kelas Yoga</a></div></div>
+<div class="panel"><img src="fotbar1.jpeg" alt="Member C02 Studio setelah kelas" loading="lazy" decoding="async"><div><div class="n">02</div><h3>Trampoline</h3><p>Latihan di mini trampoline dengan gerakan dinamis yang seru, melatih koordinasi dan kebugaran, dan ringan di sendi.</p><div class="tags"><span>Seru</span><span>Koordinasi</span><span>Bakar Kalori</span></div><a class="btn p" href="#kontak">Tanya Kelas Trampoline</a></div></div>
+<div class="panel"><img src="fotbar3.jpeg" alt="Kelas aerobic C02 Studio" loading="lazy" decoding="async"><div><div class="n">03</div><h3>Aerobic</h3><p>Gerakan energik mengikuti irama musik untuk meningkatkan stamina dan menjaga kebugaran jantung.</p><div class="tags"><span>Stamina</span><span>Energik</span><span>Jantung Sehat</span></div><a class="btn p" href="#kontak">Tanya Kelas Aerobic</a></div></div>
+</div></section>
+
+<section id="manfaat"><div class="wrap">
+<div class="eyebrow rv">Kenapa C02 Studio</div>
+<h2 class="rv">Manfaat bergabung <em>bersama kami.</em></h2>
+<div class="grid">
+<div class="card rv"><b>01</b><h3>Tubuh Lebih Bugar</h3><p>Aktivitas rutin membantu menjaga kebugaran tubuh sehari-hari.</p></div>
+<div class="card rv"><b>02</b><h3>Lebih Fleksibel</h3><p>Gerakan yoga melatih kelenturan dan menjaga ruang gerak sendi.</p></div>
+<div class="card rv"><b>03</b><h3>Jantung Sehat</h3><p>Latihan aerobic meningkatkan kebugaran jantung dan paru-paru.</p></div>
+<div class="card rv"><b>04</b><h3>Seimbang</h3><p>Trampoline melatih koordinasi dan keseimbangan tubuh.</p></div>
+<div class="card rv"><b>05</b><h3>Kurangi Stres</h3><p>Bergerak membantu suasana hati membaik dan pikiran lebih rileks.</p></div>
+<div class="card rv"><b>06</b><h3>Teman Baru</h3><p>Berolahraga bersama membuka kesempatan membangun relasi hangat.</p></div>
+</div></div></section>
+
+<section id="galeri"><div class="wrap">
+<div class="eyebrow rv">Galeri</div>
+<h2 class="rv">Momen <em>seru</em> di studio.</h2>
+<div class="bento">
+<figure class="w2 h2"><img src="fotbar3.jpeg" alt="Foto bersama member" loading="lazy"></figure>
+<figure><img src="fotbar1.jpeg" alt="Foto member di depan neon" loading="lazy"></figure>
+<figure><img src="yoga1.png" alt="Kelas yoga" loading="lazy"></figure>
+<figure class="w2"><img src="fotbar2.jpeg" alt="Member C02 Studio berpose" loading="lazy"></figure>
+<figure><img src="fotbar5.jpeg" alt="Selfie bersama" loading="lazy"></figure>
+<figure class="w2"><img src="fasilitas3.jpeg" alt="Ruang studio" loading="lazy"></figure>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<div style="text-align:center"><div class="eyebrow">FAQ</div><h2>FAQ</h2><p class="lead" style="margin:14px auto 0">Berikut adalah beberapa pertanyaan yang sering diajukan.</p></div>
+<div class="faq">
+<details><summary>Apa itu C02 Studio?</summary><div class="ans"><strong>CO2 Studio</strong> merupakan tempat untuk berolahraga, menjaga kebugaran, meningkatkan kesehatan, dan membangun gaya hidup aktif melalui berbagai kegiatan olahraga dalam suasana yang nyaman dan menyenangkan.</div></details>
+<details><summary>Kelas apa saja yang tersedia di C02 Studio?</summary><div class="ans"><strong>C02 Studio menyediakan berbagai pilihan kelas</strong>, antara lain: <ul> <li>Kelas Yoga,</li> <li>Kelas Aerobic,</li> <li>Kelas Zumba, dan</li> <li>Program kebugaran lainnya sesuai jadwal dan program studio.</li> </ul></div></details>
+<details><summary>Apakah kelas terbuka untuk pemula?</summary><div class="ans">Tentu! Kelas CO2 Studio terbuka untuk pemula maupun peserta yang sudah berpengalaman. Peserta dapat mengikuti latihan dengan menyesuaikan kemampuan masing-masing.</div></details>
+<details><summary>Apakah setiap kelas dipandu instruktur?</summary><div class="ans">Ya. Setiap kelas dipandu oleh instruktur sesuai jenis kegiatan dan program yang berlangsung.</div></details>
+<details><summary>Bagaimana cara mengetahui lokasi CO2 Studio?</summary><div class="ans">Untuk mendapatkan informasi alamat lengkap dan petunjuk lokasi, silakan menghubungi admin CO2 Studio.</div></details>
+<details><summary>Apakah C02 Studio menyediakan layanan sewa tempat?</summary><div class="ans"><strong>Ya. CO2 Studio menyediakan fasilitas sewa tempat untuk berbagai kegiatan</strong>, seperti: <ul> <li>Kegiatan olahraga dan kebugaran,</li> <li>Kelas Yoga, Aerobic, dan Zumba,</li> <li>Kegiatan komunitas,</li> <li>Workshop dan Pelatihan, dan</li> <li>Kegiatan lainnya sesuai ketentuan studio.</li> </ul> Untuk informasi harga sewa, ketersediaan jadwal, dan ketentuan penggunaan tempat, silakan menghubungi admin CO2 Studio.</div></details>
+<details><summary>Bagaimana cara mendaftar menjadi member C02 Studio?</summary><div class="ans">Pendaftaran dapat dilakukan melalui WhatsApp admin atau langsung datang ke studio. Admin akan membantu memberikan informasi mengenai pilihan kelas, jadwal, dan paket keanggotaan.</div></details>
+<details><summary>Bagaimana sistem pembayaran di CO2 Studio?</summary><div class="ans"><strong>CO2 Studio menyediakan sistem pembayaran yang fleksibel </strong>dengan beberapa pilihan: <ul> <li>Per Class: Pembayaran untuk satu kali mengikuti kelas;</li> <li>Package: Paket berdasarkan jumlah kunjungan kelas;</li> <li>Monthly Membership: Keanggotaan dengan masa berlaku bulanan; dan</li> <li>Special Package: Paket khusus atau promo sesuai program yang tersedia.</li> </ul></div></details>
+<details><summary>Apakah bisa mengikuti kelas tanpa menjadi member bulanan?</summary><div class="ans">Bisa. Peserta dapat memilih pembayaran per kelas atau paket kunjungan sesuai ketentuan yang berlaku.</div></details>
+<details><summary>Apakah paket keanggotaan bisa dipindahtangankan?</summary><div class="ans">Ketentuan pemindahtanganan paket mengikuti kebijakan CO2 Studio. Silakan menghubungi admin untuk informasi lebih lanjut.</div></details>
+<details><summary>Apakah tersedia trial class atau kelas percobaan?</summary><div class="ans">Silakan menghubungi admin untuk mengetahui ketersediaan program trial class beserta ketentuannya.</div></details>
+<details><summary>Bagaimana cara mengetahui jadwal kelas?</summary><div class="ans">Informasi jadwal kelas Yoga, Aerobic, Zumba, dan kegiatan lainnya dapat diperoleh melalui WhatsApp admin atau media sosial resmi CO2 Studio.</div></details>
+<details><summary>Bagaimana cara melakukan booking kelas?</summary><div class="ans">Peserta cukup menghubungi admin dengan menyampaikan: <ul> <li>Nama peserta,</li> <li>Jenis kelas yang ingin diikuti,</li> <li>Tanggal dan jam kelas yang diinginkan, dan</li> <li>Jumlah peserta (jika lebih dari satu orang).</li> </ul> Admin akan memeriksa ketersediaan tempat dan memberikan konfirmasi booking.</div></details>
+<details><summary>Apakah bisa langsung datang tanpa booking?</summary><div class="ans">Bisa. Namun, peserta disarankan menghubungi admin terlebih dahulu untuk memastikan kelas masih memiliki kuota.</div></details>
+<details><summary>Bagaimana jika sudah booking tetapi tidak bisa hadir?</summary><div class="ans">Peserta diharapkan segera menginformasikan pembatalan kepada admin agar tempat dapat diberikan kepada peserta lain. Ketentuan pembatalan dan penggantian jadwal mengikuti kebijakan paket yang digunakan.</div></details>
+<details><summary>Apakah member bisa mengikuti lebih dari satu jenis kelas?</summary><div class="ans">Bisa, selama paket yang dipilih mencakup kelas tersebut dan jadwal serta kuota memungkinkan.</div></details>
+<details><summary>Apa yang perlu dibawa saat mengikuti kelas?</summary><div class="ans">Peserta <strong>disarankan</strong> membawa: <ul> <li>Pakaian olahraga yang nyaman,</li> <li>Handuk Kecil,</li> <li>Air minum, dan</li> <li>Matras Yoga pribadi apabila diperlukan.</li> </ul></div></details>
+<details><summary>Apakah CO2 Studio menyediakan matras Yoga?</summary><div class="ans">Ketersediaan matras dapat dikonfirmasi kepada admin sebelum mengikuti kelas.</div></details>
+<details><summary>Apakah Yoga, Aerobic, dan Zumba cocok untuk semua usia?</summary><div class="ans">Kegiatan dapat disesuaikan dengan kemampuan fisik peserta. Bagi peserta dengan kondisi kesehatan tertentu, disarankan berkonsultasi dengan tenaga kesehatan sebelum mengikuti latihan.</div></details>
+<details><summary>Apa yang harus dilakukan jika merasa pusing atau kelelahan saat latihan?</summary><div class="ans">Segera hentikan latihan, beristirahat, dan informasikan kepada instruktur.</div></details>
+<details><summary>Apa manfaat mengikuti kelas secara rutin?</summary><div class="ans">Olahraga secara rutin dapat membantu meningkatkan kebugaran, fleksibilitas, kekuatan otot, koordinasi tubuh, serta menjaga kesehatan secara keseluruhan.</div></details>
+<details><summary>Apakah tersedia fasilitas ruang ganti dan parkir?</summary><div class="ans">Ya, CO2 Studio menyediakan fasilitas ruang ganti dan area parkir untuk kenyamanan peserta.</div></details>
+<details><summary>Berapa menit sebelum kelas sebaiknya datang?</summary><div class="ans">Peserta disarankan datang sekitar 10-15 menit sebelum kelas dimulai untuk melakukan persiapan, registrasi, dan pemanasan ringan.</div></details>
+</div></div></section>
+
+<section id="kontak"><div class="wrap"><div class="cbox on-o rv">
+<div class="eyebrow">Hubungi Kami</div>
+<h2>Siap mulai bergerak <em>bersama kami?</em></h2>
+<p>Ceritakan kelas yang kamu minati, kami bantu dengan jadwal dan pendaftaran.</p>
+<a class="btn p" href="https://wa.me/6281578747446?text=Halo%20C02%20Studio%2C%20saya%20ingin%20tanya%20kelas%20senam" target="_blank" rel="noopener">Chat via WhatsApp →</a>
+<div class="info"><span>📍 Pesona Mustika C02, Kelapa Dua, Bekasi</span><span>📱 081578747446</span><span>📷 C02 Studio</span></div>
+<a class="btn s gm" href="https://www.google.com/maps/search/?api=1&amp;query=C02+STUDIO+Pesona+Mustika+Bekasi" target="_blank" rel="noopener">Buka di Google Maps</a>
+</div></div></section>
+</main>
+<footer>© 2026 C02 Studio · Breathe, Move, Feel Good.</footer>
+<a class="wa" href="https://wa.me/6281578747446" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+(function(){
+var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return[].slice.call((c||document).querySelectorAll(s))};
+var pre=$('#pre'),hide=function(){pre.classList.add('out')};window.addEventListener('load',function(){setTimeout(hide,350)});setTimeout(hide,2500);
+var nav=$('#nav'),bar=$('#bar');
+function sc(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?y/h*100:0)+'%';nav.classList.toggle('sc',y>30)}
+addEventListener('scroll',sc,{passive:true});sc();
+$('#bg').onclick=function(){nav.classList.toggle('open')};
+$$('.links a').forEach(function(a){a.onclick=function(){nav.classList.remove('open')}});
+$('#theme').onclick=function(){var d=document.documentElement,dark=matchMedia('(prefers-color-scheme:dark)').matches,cur=d.dataset.theme||(dark?'dark':'light');d.dataset.theme=cur==='dark'?'light':'dark'};
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+$$('.rv').forEach(function(el,i){el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+var secs=$$('main section[id]'),lk={};$$('.links a').forEach(function(a){lk[a.getAttribute('href').slice(1)]=a});
+var so=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){for(var id in lk)lk[id].classList.toggle('act',id===x.target.id)}})},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(function(s){so.observe(s)});
+/* tabs */
+var tb=$$('#tabs button'),pn=$$('.panel'),ind=$('#tabs .ind');
+function pos(i){var b=tb[i];ind.style.width=b.offsetWidth+'px';ind.style.transform='translateX('+(b.offsetLeft-6)+'px)'}
+tb.forEach(function(b,i){b.onclick=function(){tb.forEach(function(x){x.classList.remove('on')});pn.forEach(function(x){x.classList.remove('on')});b.classList.add('on');pn[i].classList.add('on','in');pos(i)}});
+addEventListener('resize',function(){pos(tb.indexOf($('#tabs button.on')))});setTimeout(function(){pos(0)},200);
+/* breathe */
+var orb=$('#orb'),bt=$('#bt'),bs=$('#bs'),run=null;
+function cycle(){orb.style.transitionDuration='4s';orb.style.transform='scale(1.35)';bt.textContent='Tarik napas…';
+setTimeout(function(){bt.textContent='Tahan…'},4000);
+setTimeout(function(){orb.style.transitionDuration='5s';orb.style.transform='scale(1)';bt.textContent='Hembuskan…'},6000)}
+bs.onclick=function(){if(run){clearInterval(run);run=null;orb.style.transform='';bt.textContent='Siap?';bs.textContent='Mulai Bernapas';return}
+cycle();run=setInterval(cycle,11000);bs.textContent='Berhenti'};
+$$('details').forEach(function(d){d.ontoggle=function(){if(d.open)$$('details').forEach(function(x){if(x!==d)x.open=false})}});
+/* lightbox */
+var lb=$('#lb');$$('.bento figure').forEach(function(f){f.onclick=function(){$('img',lb).src=$('img',f).src;lb.classList.add('on')}});
+lb.onclick=function(){lb.classList.remove('on')};
+addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+})();
+</script>
 </body>
 </html>
